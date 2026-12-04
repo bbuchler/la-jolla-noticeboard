@@ -23,7 +23,7 @@
     "parentSquareUrl": "https://www.parentsquare.com",
     "websiteUrl": "https://www.altuscssd.com/"
   },
-  "currentMonth": "November 2026",
+  "currentMonth": "December 2026",
   "heroMessage": {
     "en": "Welcome to the La Jolla Noticeboard",
     "es": "Bienvenidos al Tablero de La Jolla"
@@ -73,8 +73,8 @@
         "es": "Excursiones de Diciembre: SDSU y Museo Marítimo"
       },
       "message": {
-        "en": "SDSU: Dec. 11, 10:30 AM. Maritime Museum + boat tour: Dec. 18, 11 AM to about 1:30 PM. Maritime is free for the first 15 signups. Ask your teacher to join.",
-        "es": "SDSU: 11 dic., 10:30 AM. Museo Marítimo y barco: 18 dic., 11 AM a aprox. 1:30 PM. Museo gratis para los primeros 15 inscritos. Contacta a tu maestro."
+        "en": "SDSU: Dec. 11, 10:30 AM. Maritime Museum + boat tour: Dec. 18: arrive by 10:30 AM, briefing 10:45 AM, boat 11 AM. Maritime is free for the first 15 signups. Ask your teacher to join.",
+        "es": "SDSU: 11 dic., 10:30 AM. Museo Marítimo y barco: 18 dic.: llegada 10:30 AM, charla 10:45 AM, barco 11 AM. Museo gratis para los primeros 15 inscritos. Contacta a tu maestro."
       },
       "teaser": {
         "en": "SDSU Dec. 11 · Maritime Dec. 18: first 15",
@@ -107,8 +107,8 @@
         "es": "Museo Marítimo y Paseo en Barco: 18 de Diciembre"
       },
       "message": {
-        "en": "Friday, December 18: boat tour at 11:00 AM, followed by the Maritime Museum from approximately noon to 1:30 PM. This special museum and boating experience is completely free for students, but only open to the first 15 who sign up. Contact your teacher to sign up and get permission and transportation details.",
-        "es": "Viernes 18 de diciembre: paseo en barco a las 11:00 AM, seguido del Museo Marítimo aproximadamente de 12:00 a 1:30 PM. Esta experiencia especial es totalmente gratuita para los estudiantes, pero solo está abierta a los primeros 15 que se inscriban. Contacta a tu maestro para inscribirte y recibir detalles de permisos y transporte."
+        "en": "Friday, December 18: arrive by 10:30 AM for the 10:45 AM safety briefing and 11 AM boat tour, followed by the Maritime Museum from approximately noon to 1:30 PM. This special museum and boating experience is completely free for students, but only open to the first 15 who sign up. Contact your teacher to sign up and get permission and transportation details.",
+        "es": "Viernes 18 de diciembre: llegada a las 10:30 AM, charla de seguridad a las 10:45 AM y barco a las 11 AM, seguido del Museo Marítimo aproximadamente de 12:00 a 1:30 PM. Esta experiencia especial es totalmente gratuita para los estudiantes, pero solo está abierta a los primeros 15 que se inscriban. Contacta a tu maestro para inscribirte y recibir detalles de permisos y transporte."
       },
       "teaser": {
         "en": "Interested? Contact your teacher",
@@ -249,13 +249,19 @@
   ],
   "calendarImages": [
     {
-      "month": { "en": "August 2026", "es": "Agosto 2026" },
+      "month": {
+        "en": "August 2026",
+        "es": "Agosto 2026"
+      },
       "image": "monthly-calendars/August-Calendar-2026.png?v=20260731-1",
       "pdf": "monthly-calendars/August-Calendar-2026.pdf",
       "visibleUntil": "2026-09-01"
     },
     {
-      "month": { "en": "September 2026", "es": "Septiembre 2026" },
+      "month": {
+        "en": "September 2026",
+        "es": "Septiembre 2026"
+      },
       "image": "monthly-calendars/September-Calendar-2026.png?v=20260828-1",
       "pdf": "monthly-calendars/September-Calendar-2026.pdf",
       "correction": {
@@ -265,19 +271,42 @@
       "visibleUntil": "2026-10-01"
     },
     {
-      "month": { "en": "October 2026", "es": "Octubre 2026" },
+      "month": {
+        "en": "October 2026",
+        "es": "Octubre 2026"
+      },
       "image": "monthly-calendars/October-Calendar-2026.png?v=20260925-1",
       "pdf": "monthly-calendars/October-Calendar-2026.pdf",
       "visibleUntil": "2026-11-01"
     },
     {
-      "month": { "en": "November 2026", "es": "Noviembre 2026" },
+      "month": {
+        "en": "November 2026",
+        "es": "Noviembre 2026"
+      },
       "image": "monthly-calendars/November-Calendar-2026.png?v=20261026-1",
-      "pdf": "monthly-calendars/November-Calendar-2026.pdf"
+      "pdf": "monthly-calendars/November-Calendar-2026.pdf",
+      "visibleUntil": "2026-12-01"
+    },
+    {
+      "month": {
+        "en": "December 2026",
+        "es": "Diciembre 2026"
+      },
+      "image": "monthly-calendars/December-Calendar-2026.png",
+      "pdf": "monthly-calendars/December-Calendar-2026.pdf",
+      "visibleUntil": "2027-01-01",
+      "correction": {
+        "en": "December note: the sidebar still includes November reminders. Current dates are listed below. Maritime Museum: arrive by 10:30 AM for the 10:45 AM safety briefing; boat tour starts at 11 AM. Confirm pickup arrangements with your teacher.",
+        "es": "Nota de diciembre: la barra lateral aún incluye recordatorios de noviembre. Las fechas actuales aparecen abajo. Museo Marítimo: llega antes de las 10:30 AM para la charla de seguridad de las 10:45 AM; el barco sale a las 11 AM. Confirma la recogida con tu maestro."
+      }
     }
   ],
   "learningPeriods": {
-    "heading": { "en": "Learning Periods", "es": "Periodos de Aprendizaje" },
+    "heading": {
+      "en": "Learning Periods",
+      "es": "Periodos de Aprendizaje"
+    },
     "note": {
       "en": "Stay on track by completing one course credit every 4-week learning period!",
       "es": "Mantente al dia completando un credito de curso cada periodo de aprendizaje de 4 semanas!"
@@ -285,28 +314,51 @@
     "periods": [
       {
         "name": "LP2",
-        "dates": { "en": "July 27 - August 21", "es": "27 de julio - 21 de agosto" },
+        "dates": {
+          "en": "July 27 - August 21",
+          "es": "27 de julio - 21 de agosto"
+        },
         "visibleUntil": "2026-09-01"
       },
       {
         "name": "LP3",
-        "dates": { "en": "August 24 - September 18", "es": "24 de agosto - 18 de septiembre" },
+        "dates": {
+          "en": "August 24 - September 18",
+          "es": "24 de agosto - 18 de septiembre"
+        },
         "visibleUntil": "2026-09-19"
       },
       {
         "name": "LP4",
-        "dates": { "en": "September 21 - October 16", "es": "21 de septiembre - 16 de octubre" },
+        "dates": {
+          "en": "September 21 - October 16",
+          "es": "21 de septiembre - 16 de octubre"
+        },
         "visibleUntil": "2026-10-17"
       },
       {
         "name": "LP5",
-        "dates": { "en": "October 19 - November 13", "es": "19 de octubre - 13 de noviembre" },
+        "dates": {
+          "en": "October 19 - November 13",
+          "es": "19 de octubre - 13 de noviembre"
+        },
         "visibleUntil": "2026-11-14"
       },
       {
         "name": "LP6",
-        "dates": { "en": "November 16 - December 11", "es": "16 de noviembre - 11 de diciembre" },
+        "dates": {
+          "en": "November 16 - December 11",
+          "es": "16 de noviembre - 11 de diciembre"
+        },
         "visibleUntil": "2026-12-12"
+      },
+      {
+        "name": "LP7",
+        "dates": {
+          "en": "Begins December 14",
+          "es": "Comienza el 14 de diciembre"
+        },
+        "starts": "2026-12-14"
       }
     ]
   },
@@ -874,13 +926,75 @@
           "en": "Contact your teacher for transportation, pickup, and permission details. Signing up is subject to available space.",
           "es": "Contacta a tu maestro para detalles de transporte, recogida y permisos. La inscripción está sujeta a disponibilidad."
         },
-        "actions": [{"label": {"en": "Open SDSU Permission Slip", "es": "Abrir Permiso para SDSU"}, "url": "https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:e37d58c0-eb13-4787-9405-f92b6e7c6982", "primary": true}],
+        "actions": [
+          {
+            "label": {
+              "en": "Open SDSU Permission Slip",
+              "es": "Abrir Permiso para SDSU"
+            },
+            "url": "https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:e37d58c0-eb13-4787-9405-f92b6e7c6982",
+            "primary": true
+          }
+        ],
         "image": "program-resources/SDSU-Campus-Tour-2026-12-11.png",
         "imageAlt": {
           "en": "SDSU campus tour, December 11 at 10:30 AM. Limited spaces for high school students. Contact your teacher to sign up.",
           "es": "Recorrido de SDSU, 11 de diciembre a las 10:30 AM. Cupos limitados para estudiantes de preparatoria. Contacta a tu maestro."
         }
       }
+    },
+    {
+      "date": "2026-12-11",
+      "title": {
+        "en": "End of LP6: Credits Due!",
+        "es": "Fin de LP6: ¡Entrega de Créditos!"
+      },
+      "type": "deadline"
+    },
+    {
+      "date": "2026-12-11",
+      "title": {
+        "en": "Marine Science Session: 11 AM - 12 PM (Topic TBD)",
+        "es": "Sesión de Ciencias Marinas: 11 AM - 12 PM (Tema por Confirmar)"
+      },
+      "type": "activity",
+      "details": {
+        "description": {
+          "en": "The December calendar lists a Marine Science session from 11 AM to noon. Topic is to be announced. Ask your teacher for the location and participation details. This overlaps the SDSU campus tour.",
+          "es": "El calendario de diciembre indica una sesión de Ciencias Marinas de 11 AM a 12 PM. Tema por confirmar. Consulta con tu maestro el lugar y cómo participar. Coincide con el recorrido de SDSU."
+        }
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "title": {
+        "en": "Start of Learning Period 7",
+        "es": "Inicio del Periodo de Aprendizaje 7"
+      },
+      "type": "milestone"
+    },
+    {
+      "date": "2026-12-15",
+      "title": {
+        "en": "RISE: Coping Skills, 11 AM - 12 PM on Zoom",
+        "es": "RISE: Habilidades de Afrontamiento, 11 AM - 12 PM por Zoom"
+      },
+      "type": "activity",
+      "details": {
+        "description": {
+          "en": "Join the RISE Coping Skills session on Zoom. Ask your teacher for the meeting link.",
+          "es": "Participa en la sesión RISE sobre habilidades de afrontamiento por Zoom. Pide el enlace a tu maestro."
+        }
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "title": {
+        "en": "Altus Arts: Self-Portraits, 1 PM - 2 PM",
+        "es": "Altus Arts: Autorretratos, 1 PM - 2 PM"
+      },
+      "type": "activity",
+      "opportunityId": "altus-arts"
     },
     {
       "date": "2026-12-18",
@@ -896,11 +1010,47 @@
           "en": "Friday, December 18: boat tour at 11:00 AM, followed by the Maritime Museum from approximately noon to 1:30 PM. This special museum and boating experience is completely free for students, but only open to the first 15 who sign up. Contact your teacher to sign up and get permission and transportation details.",
           "es": "Viernes 18 de diciembre: paseo en barco a las 11:00 AM, seguido del Museo Marítimo aproximadamente de 12:00 a 1:30 PM. Esta experiencia especial es totalmente gratuita para los estudiantes, pero solo está abierta a los primeros 15 que se inscriban. Contacta a tu maestro para inscribirte y recibir detalles de permisos y transporte."
         },
-        "actions": [{"label": {"en": "Open Maritime Museum Permission Slip", "es": "Abrir Permiso del Museo Marítimo"}, "url": "https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:e7aa3574-344e-499f-8f2d-cb6c57bf0922", "primary": true}],
+        "actions": [
+          {
+            "label": {
+              "en": "Open Maritime Museum Permission Slip",
+              "es": "Abrir Permiso del Museo Marítimo"
+            },
+            "url": "https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:e7aa3574-344e-499f-8f2d-cb6c57bf0922",
+            "primary": true
+          }
+        ],
         "image": "program-resources/Maritime-Museum-2026-12-18.png",
         "imageAlt": {
           "en": "Maritime Museum and boat tour, December 18: boat at 11 AM, museum approximately noon to 1:30 PM. Free for the first 15 students who sign up.",
           "es": "Museo Marítimo y barco, 18 de diciembre: barco a las 11 AM y museo aproximadamente de 12:00 a 1:30 PM. Gratis para los primeros 15 inscritos."
+        },
+        "facts": [
+          {
+            "label": {
+              "en": "Arrival and schedule",
+              "es": "Llegada y horario"
+            },
+            "value": {
+              "en": "Friday, December 18: arrive by 10:30 AM; safety briefing at 10:45 AM; boat tour at 11 AM; museum visit approximately noon-1:30 PM.",
+              "es": "Viernes 18 de diciembre: llega antes de las 10:30 AM; charla de seguridad a las 10:45 AM; barco a las 11 AM; museo aproximadamente de 12:00 a 1:30 PM."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "ends": "2026-12-31",
+      "title": {
+        "en": "School Closed: Winter Break (December 21-31)",
+        "es": "Escuela Cerrada: Vacaciones de Invierno (21-31 de Diciembre)"
+      },
+      "type": "closed",
+      "details": {
+        "description": {
+          "en": "The December calendar marks December 21-31 as winter break. January's return date is not shown on this calendar.",
+          "es": "El calendario de diciembre marca vacaciones de invierno del 21 al 31 de diciembre. La fecha de regreso en enero no aparece en este calendario."
         }
       }
     }
@@ -908,121 +1058,267 @@
   "caaspp": null,
   "recurringEvents": [
     {
-      "day": { "en": "Monday", "es": "Lunes" },
+      "day": {
+        "en": "Monday",
+        "es": "Lunes"
+      },
       "events": [
         {
-          "name": { "en": "ELA (October 5, 12, 19 & 26)", "es": "ELA (5, 12, 19 y 26 de octubre)" },
+          "name": {
+            "en": "ELA (October 5, 12, 19 & 26)",
+            "es": "ELA (5, 12, 19 y 26 de octubre)"
+          },
           "time": "11 AM - 12 PM",
-          "location": { "en": "Ask your teacher for details", "es": "Pregunta a tu maestro por los detalles" },
+          "location": {
+            "en": "Ask your teacher for details",
+            "es": "Pregunta a tu maestro por los detalles"
+          },
           "type": "class",
           "visibleUntil": "2026-10-27"
         }
       ]
     },
     {
-      "day": { "en": "Tuesday", "es": "Martes" },
+      "day": {
+        "en": "Tuesday",
+        "es": "Martes"
+      },
       "events": [
         {
-          "name": { "en": "CLD (October 6, 13, 20 & 27)", "es": "CLD (6, 13, 20 y 27 de octubre)" },
+          "name": {
+            "en": "CLD (October 6, 13, 20 & 27)",
+            "es": "CLD (6, 13, 20 y 27 de octubre)"
+          },
           "time": "10 AM - 11:30 AM",
-          "location": { "en": "Pacific Beach Resource Center", "es": "Centro de Recursos Pacific Beach" },
+          "location": {
+            "en": "Pacific Beach Resource Center",
+            "es": "Centro de Recursos Pacific Beach"
+          },
           "type": "class",
           "visibleUntil": "2026-10-28"
         }
       ]
     },
     {
-      "day": { "en": "Wednesday", "es": "Miercoles" },
+      "day": {
+        "en": "Wednesday",
+        "es": "Miercoles"
+      },
       "events": [
         {
-          "name": { "en": "Math Lab (October 7, 14, 21 & 28)", "es": "Laboratorio de Matemáticas (7, 14, 21 y 28 de octubre)" },
+          "name": {
+            "en": "Math Lab (October 7, 14, 21 & 28)",
+            "es": "Laboratorio de Matemáticas (7, 14, 21 y 28 de octubre)"
+          },
           "time": "10 AM - 11 AM",
-          "location": { "en": "Ask your teacher for details", "es": "Pregunta a tu maestro por los detalles" },
+          "location": {
+            "en": "Ask your teacher for details",
+            "es": "Pregunta a tu maestro por los detalles"
+          },
           "type": "class",
           "visibleUntil": "2026-10-29"
         },
         {
-          "name": { "en": "HS ELD (Zoom, October)", "es": "ELD Preparatoria (Zoom, octubre)" },
+          "name": {
+            "en": "HS ELD (Zoom, October)",
+            "es": "ELD Preparatoria (Zoom, octubre)"
+          },
           "time": "11 AM - 12 PM",
-          "location": { "en": "Zoom", "es": "Zoom" },
+          "location": {
+            "en": "Zoom",
+            "es": "Zoom"
+          },
           "type": "class",
           "visibleUntil": "2026-10-29"
         },
         {
-          "name": { "en": "Math Lab (November 4 & 18)", "es": "Laboratorio de Matemáticas (4 y 18 de noviembre)" },
+          "name": {
+            "en": "Math Lab (November 4 & 18)",
+            "es": "Laboratorio de Matemáticas (4 y 18 de noviembre)"
+          },
           "time": "10 AM - 11 AM",
-          "location": { "en": "Ask your teacher for details", "es": "Pregunta a tu maestro por los detalles" },
+          "location": {
+            "en": "Ask your teacher for details",
+            "es": "Pregunta a tu maestro por los detalles"
+          },
           "type": "class",
           "starts": "2026-11-01",
           "visibleUntil": "2026-11-19"
         },
         {
-          "name": { "en": "HS ELD (Zoom, November 4 & 18)", "es": "ELD Preparatoria (Zoom, 4 y 18 de noviembre)" },
+          "name": {
+            "en": "HS ELD (Zoom, November 4 & 18)",
+            "es": "ELD Preparatoria (Zoom, 4 y 18 de noviembre)"
+          },
           "time": "11 AM - 12 PM",
-          "location": { "en": "Zoom", "es": "Zoom" },
+          "location": {
+            "en": "Zoom",
+            "es": "Zoom"
+          },
           "type": "class",
           "starts": "2026-11-01",
           "visibleUntil": "2026-11-19"
+        },
+        {
+          "name": {
+            "en": "Math Lab (December 2, 9 & 16)",
+            "es": "Laboratorio de Matemáticas (2, 9 y 16 de diciembre)"
+          },
+          "time": "10 AM - 11 AM",
+          "location": {
+            "en": "Ask your teacher for location details",
+            "es": "Consulta el lugar con tu maestro"
+          },
+          "type": "class",
+          "starts": "2026-12-01",
+          "visibleUntil": "2026-12-17"
+        },
+        {
+          "name": {
+            "en": "ELD (December 2, 9 & 16)",
+            "es": "ELD (2, 9 y 16 de diciembre)"
+          },
+          "time": "11 AM - 12 PM",
+          "location": {
+            "en": "Zoom",
+            "es": "Zoom"
+          },
+          "type": "class",
+          "starts": "2026-12-01",
+          "visibleUntil": "2026-12-17"
         }
       ]
     },
     {
-      "day": { "en": "Thursday", "es": "Jueves" },
+      "day": {
+        "en": "Thursday",
+        "es": "Jueves"
+      },
       "events": [
         {
-          "name": { "en": "Personal Finance (October 8 & 15)", "es": "Finanzas Personales (8 y 15 de octubre)" },
+          "name": {
+            "en": "Personal Finance (October 8 & 15)",
+            "es": "Finanzas Personales (8 y 15 de octubre)"
+          },
           "time": "11 AM - 12 PM",
-          "location": { "en": "La Jolla Resource Center", "es": "Centro de Recursos La Jolla" },
+          "location": {
+            "en": "La Jolla Resource Center",
+            "es": "Centro de Recursos La Jolla"
+          },
           "type": "class",
           "visibleUntil": "2026-10-16"
         },
         {
-          "name": { "en": "Personal Finance (November 5, 12 & 19)", "es": "Finanzas Personales (5, 12 y 19 de noviembre)" },
+          "name": {
+            "en": "Personal Finance (November 5, 12 & 19)",
+            "es": "Finanzas Personales (5, 12 y 19 de noviembre)"
+          },
           "time": "11 AM - 12 PM",
-          "location": { "en": "La Jolla Resource Center", "es": "Centro de Recursos La Jolla" },
+          "location": {
+            "en": "La Jolla Resource Center",
+            "es": "Centro de Recursos La Jolla"
+          },
           "type": "class",
           "starts": "2026-11-01",
           "visibleUntil": "2026-11-20"
+        },
+        {
+          "name": {
+            "en": "Personal Finance (December 3, 10 & 17)",
+            "es": "Finanzas Personales (3, 10 y 17 de diciembre)"
+          },
+          "time": "11 AM - 12 PM",
+          "location": {
+            "en": "La Jolla Resource Center",
+            "es": "Centro de Recursos La Jolla"
+          },
+          "type": "class",
+          "starts": "2026-12-01",
+          "visibleUntil": "2026-12-18"
         }
       ]
     },
     {
-      "day": { "en": "Friday", "es": "Viernes" },
+      "day": {
+        "en": "Friday",
+        "es": "Viernes"
+      },
       "events": [
         {
-          "name": { "en": "Early College Credit Support (September 11 & 25)", "es": "Apoyo de Credito Universitario Temprano (11 y 25 de septiembre)" },
+          "name": {
+            "en": "Early College Credit Support (September 11 & 25)",
+            "es": "Apoyo de Credito Universitario Temprano (11 y 25 de septiembre)"
+          },
           "time": "1 PM - 3 PM",
-          "location": { "en": "La Jolla Resource Center", "es": "Centro de Recursos La Jolla" },
+          "location": {
+            "en": "La Jolla Resource Center",
+            "es": "Centro de Recursos La Jolla"
+          },
           "type": "support",
           "visibleUntil": "2026-09-26"
         },
         {
-          "name": { "en": "Early College Credit Support (October 2, 9, 16, 23 & 30)", "es": "Apoyo de Crédito Universitario Temprano (2, 9, 16, 23 y 30 de octubre)" },
+          "name": {
+            "en": "Early College Credit Support (October 2, 9, 16, 23 & 30)",
+            "es": "Apoyo de Crédito Universitario Temprano (2, 9, 16, 23 y 30 de octubre)"
+          },
           "time": "1 PM - 3 PM",
-          "location": {"en": "Zoom with Amanda: use the Dual Enrollment guide below", "es": "Zoom con Amanda: usa la guía de Inscripción Doble de abajo"},
+          "location": {
+            "en": "Zoom with Amanda: use the Dual Enrollment guide below",
+            "es": "Zoom con Amanda: usa la guía de Inscripción Doble de abajo"
+          },
           "type": "support",
           "visibleUntil": "2026-10-31"
         },
         {
-          "name": { "en": "Early College Credit Support (November 6, 13 & 20)", "es": "Apoyo de Crédito Universitario Temprano (6, 13 y 20 de noviembre)" },
+          "name": {
+            "en": "Early College Credit Support (November 6, 13 & 20)",
+            "es": "Apoyo de Crédito Universitario Temprano (6, 13 y 20 de noviembre)"
+          },
           "time": "1 PM - 3 PM",
-          "location": { "en": "Zoom with Amanda: use the Dual Enrollment guide below", "es": "Zoom con Amanda: usa la guía de Inscripción Doble de abajo" },
+          "location": {
+            "en": "Zoom with Amanda: use the Dual Enrollment guide below",
+            "es": "Zoom con Amanda: usa la guía de Inscripción Doble de abajo"
+          },
           "type": "support",
           "starts": "2026-11-01",
           "visibleUntil": "2026-11-21"
+        },
+        {
+          "name": {
+            "en": "Early College Credit Support (December 4, 11 & 18)",
+            "es": "Apoyo de Crédito Universitario Temprano (4, 11 y 18 de diciembre)"
+          },
+          "time": "1 PM - 3 PM",
+          "location": {
+            "en": "Zoom with Amanda: use the Dual Enrollment guide",
+            "es": "Zoom con Amanda: consulta la guía de Inscripción Doble"
+          },
+          "type": "support",
+          "starts": "2026-12-01",
+          "visibleUntil": "2026-12-19"
         }
       ],
-      "note": { "en": "Non-student day. The Resource Center is generally closed except for scheduled support sessions or appointments. Students are still responsible for completing work from home.", "es": "Dia sin estudiantes. El Centro de Recursos generalmente esta cerrado, excepto para sesiones de apoyo o citas programadas. Los estudiantes siguen siendo responsables de completar su trabajo desde casa." }
+      "note": {
+        "en": "Non-student day. The Resource Center is generally closed except for scheduled support sessions or appointments. Students are still responsible for completing work from home.",
+        "es": "Dia sin estudiantes. El Centro de Recursos generalmente esta cerrado, excepto para sesiones de apoyo o citas programadas. Los estudiantes siguen siendo responsables de completar su trabajo desde casa."
+      }
     },
     {
-      "day": { "en": "Weekends & Holidays", "es": "Fines de Semana y Dias Festivos" },
+      "day": {
+        "en": "Weekends & Holidays",
+        "es": "Fines de Semana y Dias Festivos"
+      },
       "events": [],
-      "note": { "en": "Coursework is available 24/7. Teachers respond on the next scheduled school day.", "es": "El trabajo escolar esta disponible las 24 horas. Los maestros responden el siguiente dia escolar programado." }
+      "note": {
+        "en": "Coursework is available 24/7. Teachers respond on the next scheduled school day.",
+        "es": "El trabajo escolar esta disponible las 24 horas. Los maestros responden el siguiente dia escolar programado."
+      }
     }
   ],
   "seasonalNote": {
-    "en": "Learning Period 5 ends November 13, and Learning Period 6 begins November 16. School is closed November 10 for a non-instructional day, November 11 for Veterans Day, and November 23-27 for Thanksgiving break.",
-    "es": "El Periodo de Aprendizaje 5 termina el 13 de noviembre y el Periodo de Aprendizaje 6 comienza el 16 de noviembre. La escuela está cerrada el 10 de noviembre por un día no instructivo, el 11 de noviembre por el Día de los Veteranos y del 23 al 27 de noviembre por las vacaciones de Acción de Gracias."
+    "en": "LP6 credits are due December 11. LP7 begins December 14. Winter break is shown December 21-31 on this calendar; January's return date will be shared when confirmed.",
+    "es": "Los créditos de LP6 se entregan el 11 de diciembre. LP7 comienza el 14 de diciembre. Este calendario indica vacaciones del 21 al 31 de diciembre; la fecha de regreso en enero se compartirá cuando se confirme."
   },
   "fieldTrips": [
     {
@@ -1093,7 +1389,13 @@
         "en": "SDSU Campus Tour",
         "es": "Recorrido del Campus de SDSU"
       },
-      "permissionSlip": {"label": {"en": "Open SDSU Permission Slip", "es": "Abrir Permiso para SDSU"}, "url": "https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:e37d58c0-eb13-4787-9405-f92b6e7c6982"},
+      "permissionSlip": {
+        "label": {
+          "en": "Open SDSU Permission Slip",
+          "es": "Abrir Permiso para SDSU"
+        },
+        "url": "https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:e37d58c0-eb13-4787-9405-f92b6e7c6982"
+      },
       "address": "San Diego State University: Prospective Student Center, Student Services West (clock tower)",
       "time": {
         "en": "Friday, December 11: 10:30 AM guided tour (45 minutes). Arrive 5-10 minutes early for check-in.",
@@ -1135,17 +1437,27 @@
         "en": "Maritime Museum + Boat Tour: December 18",
         "es": "Museo Marítimo y Paseo en Barco: 18 de Diciembre"
       },
-      "permissionSlip": {"label": {"en": "Open Maritime Museum Permission Slip", "es": "Abrir Permiso del Museo Marítimo"}, "url": "https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:e7aa3574-344e-499f-8f2d-cb6c57bf0922"},
+      "permissionSlip": {
+        "label": {
+          "en": "Open Maritime Museum Permission Slip",
+          "es": "Abrir Permiso del Museo Marítimo"
+        },
+        "url": "https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:e7aa3574-344e-499f-8f2d-cb6c57bf0922"
+      },
       "address": "Maritime Museum of San Diego",
       "time": {
-        "en": "December 18: Boat tour 11 AM; museum approximately noon-1:30 PM",
-        "es": "18 de diciembre: barco 11 AM; museo aproximadamente 12:00-1:30 PM"
+        "en": "Friday, December 18: arrive by 10:30 AM; safety briefing at 10:45 AM; boat tour at 11 AM; museum visit approximately noon-1:30 PM.",
+        "es": "Viernes 18 de diciembre: llega antes de las 10:30 AM; charla de seguridad a las 10:45 AM; barco a las 11 AM; museo aproximadamente de 12:00 a 1:30 PM."
       },
       "description": {
         "en": "Friday, December 18: boat tour at 11:00 AM, followed by the Maritime Museum from approximately noon to 1:30 PM. This special museum and boating experience is completely free for students, but only open to the first 15 who sign up. Contact your teacher to sign up and get permission and transportation details.",
         "es": "Viernes 18 de diciembre: paseo en barco a las 11:00 AM, seguido del Museo Marítimo aproximadamente de 12:00 a 1:30 PM. Esta experiencia especial es totalmente gratuita para los estudiantes, pero solo está abierta a los primeros 15 que se inscriban. Contacta a tu maestro para inscribirte y recibir detalles de permisos y transporte."
       },
       "reminders": [
+        {
+          "en": "Arrive by 10:30 AM, 15 minutes before the required 10:45 AM safety briefing. The boat tour begins at 11 AM. Confirm pickup time with your teacher.",
+          "es": "Llega antes de las 10:30 AM, 15 minutos antes de la charla de seguridad de las 10:45 AM. El barco sale a las 11 AM. Confirma la hora de recogida con tu maestro."
+        },
         {
           "en": "Confirm permission, meeting point, transportation, and pickup arrangements with your teacher.",
           "es": "Confirma permisos, punto de encuentro, transporte y recogida con tu maestro."
@@ -1206,6 +1518,10 @@
       "icon": "🌊",
       "details": [
         {
+          "en": "Friday, December 18: arrive by 10:30 AM; safety briefing at 10:45 AM; boat tour at 11 AM; museum visit approximately noon-1:30 PM.",
+          "es": "Viernes 18 de diciembre: llega antes de las 10:30 AM; charla de seguridad a las 10:45 AM; barco a las 11 AM; museo aproximadamente de 12:00 a 1:30 PM."
+        },
+        {
           "en": "Friday, December 18: boat tour at 11:00 AM, followed by the Maritime Museum from approximately noon to 1:30 PM. This special museum and boating experience is completely free for students, but only open to the first 15 who sign up. Contact your teacher to sign up and get permission and transportation details.",
           "es": "Viernes 18 de diciembre: paseo en barco a las 11:00 AM, seguido del Museo Marítimo aproximadamente de 12:00 a 1:30 PM. Esta experiencia especial es totalmente gratuita para los estudiantes, pero solo está abierta a los primeros 15 que se inscriban. Contacta a tu maestro para inscribirte y recibir detalles de permisos y transporte."
         },
@@ -1217,10 +1533,29 @@
     },
     {
       "id": "personal-finance",
-      "courseAccess": {"url": "https://bit.ly/altuspf", "label": {"en": "Sign in to Personal Finance", "es": "Entrar a Finanzas Personales"}, "help": {"en": "Use the username and password your teacher provides.", "es": "Usa el nombre de usuario y la contraseña que te da tu maestro."}},
-      "title": { "en": "Personal Finance Workshop", "es": "Taller de Finanzas Personales" },
-      "subtitle": { "en": "Your Money. Your Future.", "es": "Tu Dinero. Tu Futuro." },
-      "schedule": { "en": "Starts Thursday, October 8, 11 AM - 12 PM; meets most Thursdays", "es": "Comienza el jueves 8 de octubre, 11 AM - 12 PM; se reúne la mayoría de los jueves" },
+      "courseAccess": {
+        "url": "https://bit.ly/altuspf",
+        "label": {
+          "en": "Sign in to Personal Finance",
+          "es": "Entrar a Finanzas Personales"
+        },
+        "help": {
+          "en": "Use the username and password your teacher provides.",
+          "es": "Usa el nombre de usuario y la contraseña que te da tu maestro."
+        }
+      },
+      "title": {
+        "en": "Personal Finance Workshop",
+        "es": "Taller de Finanzas Personales"
+      },
+      "subtitle": {
+        "en": "Your Money. Your Future.",
+        "es": "Tu Dinero. Tu Futuro."
+      },
+      "schedule": {
+        "en": "Starts Thursday, October 8, 11 AM - 12 PM; meets most Thursdays",
+        "es": "Comienza el jueves 8 de octubre, 11 AM - 12 PM; se reúne la mayoría de los jueves"
+      },
       "location": {
         "en": "La Jolla Resource Center, 7456 Girard Ave, La Jolla, CA 92037",
         "es": "Centro de Recursos La Jolla, 7456 Girard Ave, La Jolla, CA 92037"
@@ -1230,13 +1565,31 @@
         "es": "Aprende a crear riqueza, tomar decisiones inteligentes con tu dinero y alcanzar la vida que deseas. Las sesiones usan retos prácticos, juegos y decisiones de la vida real. Los estudiantes pueden obtener crédito de curso por participar."
       },
       "details": [
-        { "en": "Investing and building wealth", "es": "Inversión y creación de riqueza" },
-        { "en": "Banking, saving, and money systems", "es": "Banca, ahorro y sistemas de dinero" },
-        { "en": "Money mindset and habits", "es": "Mentalidad y hábitos financieros" },
-        { "en": "Paychecks, taxes, and planning for your first car", "es": "Cheques de pago, impuestos y planificación para tu primer automóvil" }
+        {
+          "en": "Investing and building wealth",
+          "es": "Inversión y creación de riqueza"
+        },
+        {
+          "en": "Banking, saving, and money systems",
+          "es": "Banca, ahorro y sistemas de dinero"
+        },
+        {
+          "en": "Money mindset and habits",
+          "es": "Mentalidad y hábitos financieros"
+        },
+        {
+          "en": "Paychecks, taxes, and planning for your first car",
+          "es": "Cheques de pago, impuestos y planificación para tu primer automóvil"
+        }
       ],
-      "eligibility": { "en": "Middle and high school students", "es": "Estudiantes de secundaria y preparatoria" },
-      "signup": { "en": "RSVP as soon as possible. Email the student's name and grade to bbuchler@altusschools.net so we can plan for the group.", "es": "Confirma lo antes posible. Envía el nombre y grado del estudiante a bbuchler@altusschools.net para que podamos planificar el grupo." },
+      "eligibility": {
+        "en": "Middle and high school students",
+        "es": "Estudiantes de secundaria y preparatoria"
+      },
+      "signup": {
+        "en": "RSVP as soon as possible. Email the student's name and grade to bbuchler@altusschools.net so we can plan for the group.",
+        "es": "Confirma lo antes posible. Envía el nombre y grado del estudiante a bbuchler@altusschools.net para que podamos planificar el grupo."
+      },
       "icon": "💰",
       "flyer": {
         "image": "program-resources/Personal-Finance-Workshop-2026.png",
@@ -1244,7 +1597,10 @@
           "en": "Personal Finance Workshop flyer: Your Money, Your Future. Starts October 8, 2026, at the La Jolla Resource Center.",
           "es": "Volante del Taller de Finanzas Personales: Tu Dinero, Tu Futuro. Comienza el 8 de octubre de 2026 en el Centro de Recursos La Jolla."
         },
-        "caption": { "en": "View the full-size Personal Finance flyer", "es": "Ver el volante de Finanzas Personales en tamaño completo" }
+        "caption": {
+          "en": "View the full-size Personal Finance flyer",
+          "es": "Ver el volante de Finanzas Personales en tamaño completo"
+        }
       }
     }
   ],
