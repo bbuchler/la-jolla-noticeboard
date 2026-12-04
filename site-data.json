@@ -295,11 +295,7 @@
       },
       "image": "monthly-calendars/December-Calendar-2026.png",
       "pdf": "monthly-calendars/December-Calendar-2026.pdf",
-      "visibleUntil": "2027-01-01",
-      "correction": {
-        "en": "December note: the sidebar still includes November reminders. Current dates are listed below. Maritime Museum: arrive by 10:30 AM for the 10:45 AM safety briefing; boat tour starts at 11 AM. Confirm pickup arrangements with your teacher.",
-        "es": "Nota de diciembre: la barra lateral aún incluye recordatorios de noviembre. Las fechas actuales aparecen abajo. Museo Marítimo: llega antes de las 10:30 AM para la charla de seguridad de las 10:45 AM; el barco sale a las 11 AM. Confirma la recogida con tu maestro."
-      }
+      "visibleUntil": "2027-01-01"
     }
   ],
   "learningPeriods": {
