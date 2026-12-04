@@ -1639,6 +1639,22 @@ h1, h2, h3, h4 {
     font-size: 0.95rem;
 }
 .program-details li + li { margin-top: 10px; }
+
+.program-course-access {
+    margin-top: 16px;
+}
+
+.program-course-access .btn {
+    max-width: 100%;
+    white-space: normal;
+    text-align: center;
+}
+
+.program-course-access p {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
 .program-card:not(#marine-science) { max-width: 360px; width: 100%; justify-self: center; }
 
 /* ============================================
